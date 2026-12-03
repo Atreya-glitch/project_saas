@@ -1,0 +1,6 @@
+{
+  "name": "Alpha SaaS Startup India",
+  "description": "Responsive admin dashboard for Alpha SaaS Startup India with KPI summary cards and INR transaction tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
